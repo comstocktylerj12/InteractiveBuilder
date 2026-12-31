@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>eXperience Studio</title>
+<meta name="description" content="A clickable prototype of a visual builder for interactive news pieces, like a site builder for charts, maps, video, tables, 3D models and slideshow stories. Paste an article for AI suggestions or start with a blank component, edit text directly in the live preview, change data, style it, and copy embed code. Bright, minimal interface with forest green accents and sample water-supply data.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Playfair+Display:wght@700&family=Libre+Franklin:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="mark" role="note">Public demo. Don’t enter classified or sensitive information.</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nar" viewBox="0 0 48 48"><path d="M12.500 19.500 4 5.500l11.800 11.300z" fill="#dd942c"/><path d="M7.500 28.500C7.500 20 14.500 15 22.500 15c8 0 12.500 4.200 15 8.200.9 1.500 2.300 1.300 2.500-.4.2-1.900-.7-3.600-2.600-5 3-.6 5.400.3 6.700 2.700 1.100-1.700 2-2.300 3.400-2.400.3 4.200-1.500 6.800-3.700 8.600C41.300 34.500 34 40 23.500 40 13.500 40 7.500 35.500 7.500 28.500z" fill="currentColor"/><path d="M9.200 32.500c4.300 2.300 9.600 2.600 14.600.8 1.300 3.300 4.300 5.200 7.700 5.300-2.500.9-5.200 1.400-8 1.400-7.600 0-12.900-2.700-14.300-7.500z" fill="var(--belly,#a9bac6)"/><circle cx="15.500" cy="25.500" r="1.900" fill="var(--eye,#fff)"/></symbol></svg>
+<div id="row"><div id="app"><main class="new"><div class="top"><b class="brand"><svg viewBox="0 0 104 116" aria-hidden="true"><path fill="#355544" d="M46.5 3.68A11 11 0 0 1 57.5 3.68L96.3 26.07A11 11 0 0 1 101.8 35.6L101.8 80.4A11 11 0 0 1 96.3 89.93L57.5 112.32A11 11 0 0 1 46.5 112.32L7.7 89.93A11 11 0 0 1 2.2 80.4L2.2 35.6A11 11 0 0 1 7.7 26.07Z"/><path fill="#fff" d="M15.88 37.53L31.91 37.53A3.44 3.44 0 0 1 34.63 38.86L56.02 66.4A1.53 1.53 0 0 0 57.23 66.99L73.35 66.99A2.7 2.7 0 0 0 73.35 61.6L61.95 61.6A13.77 12.78 0 0 1 48.17 48.82A12.4 11.29 0 0 1 60.57 37.53L88.34 37.53A0.77 0.77 0 0 1 88.99 38.7L83.71 47.11A1.53 1.53 0 0 1 82.41 47.82L62.98 47.82A2.51 2.51 0 0 0 62.98 52.83L75.95 52.83A12.42 12.42 0 0 1 75.95 77.67L51.09 77.67A6.12 6.12 0 0 1 46.11 75.11L39.84 66.36A0.38 0.38 0 0 0 39.22 66.36L31.76 76.86A1.91 1.91 0 0 1 30.2 77.67L15.74 77.67A0.84 0.84 0 0 1 15.08 76.29L29.26 58.85A0.96 0.96 0 0 0 29.29 57.67L15.21 38.88A0.84 0.84 0 0 1 15.88 37.53Z"/></svg><span><i class="lg">e</i>X<i class="lg">perience </i>Studio</span></b></div><h1>What are you making?</h1><p class="lede">Paste your story, attach files, or both. I’ll suggest charts, maps and slides that fit.</p></main></div><aside id="wally" aria-label="Wally Chat" inert></aside></div>
+<div id="toast" role="status"></div>
+<script src="renderer.js"></script>
+<script src="geo.js"></script>
+<script src="files.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
